@@ -1,3 +1,6 @@
 #list of files that won't be tracked
 .env
 api_secrets.txt
+
+#folders
+bronze
